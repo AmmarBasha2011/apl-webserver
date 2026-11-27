@@ -1,0 +1,26 @@
+{
+  "name": "webserver",
+  "version": "1.0.0",
+  "title": "مكتبة webserver للغة APL",
+  "description": "كلمات عربية للغة APL تلف aiohttp, anyio, click, h11, httpcore, httptools, httpx, httpx2, uvicorn.",
+  "entry": "webserver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp",
+    "anyio",
+    "click",
+    "h11",
+    "httpcore",
+    "httptools",
+    "httpx",
+    "httpx2",
+    "uvicorn"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "webserver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-webserver"
+}
