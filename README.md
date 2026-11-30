@@ -81,7 +81,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `HTTP_نواة_وكيل` | `httpcore.Proxy` | دالة |
 | `HTTP_نواة_وكيل_خطأ` | `httpcore.ProxyError` | دالة |
 | `HTTP_وكيل` | `httpcore.HTTPProxy` | دالة |
-| `H_11_بروتوكول` | `uvicorn.protocols.http.h11_impl.H11Protocol` | دالة |
 | `JSON_حمولة` | `aiohttp.JsonPayload` | دالة |
 | `UUID_معامل_نوع` | `click.types.UUIDParameterType` | دالة |
 | `WSGI_ناقل` | `httpx.WSGITransport` | دالة |
@@ -90,7 +89,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `socks_وكيل` | `httpcore.SOCKSProxy` | دالة |
 | `sse_خطأ` | `httpx2.SSEError` | دالة |
 | `udp_مقبس` | `anyio.abc.UDPSocket` | دالة |
-| `آسينيو_حلقة_مصنع` | `uvicorn.loops.asyncio.asyncio_loop_factory` | دالة |
 | `آمن_نداء` | `click.types.safecall` | دالة |
 | `أبقِ_افتح_ملف` | `click.utils.KeepOpenFile` | دالة |
 | `أحداث_رؤوس` | `h11._events.Headers` | دالة |
@@ -105,7 +103,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `أساس_ناقل_2` | `httpx2.BaseTransport` | دالة |
 | `أساسي_تصديق` | `httpx.BasicAuth` | دالة |
 | `أساسي_تصديق_2` | `httpx2.BasicAuth` | دالة |
-| `أضف_إكمال_صنف` | `click.shell_completion.add_completion_class` | دالة |
 | `أغلق_غير_متزامن_إجبار_بالكامل` | `anyio.aclose_forcefully` | دالة |
 | `أكثر_من_كثير_تحويلات_2` | `httpx2.TooManyRedirects` | دالة |
 | `ألغِ_نطاق` | `anyio.CancelScope` | دالة |
@@ -121,7 +118,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `إعداد_هو_مجلد` | `uvicorn.config.is_dir` | دالة |
 | `إغلاق_خطأ` | `httpx.CloseError` | دالة |
 | `إغلاق_خطأ_2` | `httpx2.CloseError` | دالة |
-| `إكمال_عنصر` | `click.shell_completion.CompletionItem` | دالة |
 | `إلى_حالي_افتراضي_خيط_محدِّد` | `anyio.to_thread.current_default_thread_limiter` | دالة |
 | `إلى_خيط_شغّل_زامن` | `anyio.to_thread.run_sync` | دالة |
 | `إنشاء_SSL_سياق` | `httpx.create_ssl_context` | دالة |
@@ -151,7 +147,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `احذف_3` | `httpx2.delete` | دالة |
 | `احصل_2` | `httpx.get` | دالة |
 | `احصل_3` | `httpx2.get` | دالة |
-| `احصل_إكمال_صنف` | `click.shell_completion.get_completion_class` | دالة |
 | `احصل_بيئة_وكيل_لأجل_URL` | `aiohttp.client.get_env_proxy_for_url` | دالة |
 | `احصل_تطبيق_مجلد` | `click.get_app_dir` | دالة |
 | `احصل_ثنائي_تدفق` | `click.get_binary_stream` | دالة |
@@ -182,18 +177,15 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `استيراد_من_نص` | `uvicorn.config.import_from_string` | دالة |
 | `استيراد_من_نص_خطأ` | `uvicorn.config.ImportFromStringError` | دالة |
 | `اسحب_سياق` | `click.core.pop_context` | دالة |
-| `اطبع_إصدار` | `uvicorn.main.print_version` | دالة |
 | `اطلب_2` | `httpx.Request` | دالة |
 | `اطلب_3` | `httpx.request` | دالة |
 | `اطلب_4` | `httpx2.Request` | دالة |
 | `اطلب_5` | `httpx2.request` | دالة |
 | `اطلب_6` | `h11.Request` | دالة |
-| `اطلب_استجابة_دورة` | `uvicorn.protocols.http.h11_impl.RequestResponseCycle` | دالة |
 | `اطلب_خطأ` | `httpx.RequestError` | دالة |
 | `اطلب_خطأ_2` | `httpx2.RequestError` | دالة |
 | `اطلب_لا_قراءة` | `httpx.RequestNotRead` | دالة |
 | `اطلب_لا_قراءة_2` | `httpx2.RequestNotRead` | دالة |
-| `اعمل_إدخال_تدفق` | `click.testing.make_input_stream` | دالة |
 | `اعمل_افتراضي_قصير_مساعدة` | `click.core.make_default_short_help` | دالة |
 | `اعمل_نص` | `click.core.make_str` | دالة |
 | `افتح_إشارة_مستقبِل` | `anyio.open_signal_receiver` | دالة |
@@ -202,7 +194,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `افتح_ملف_2` | `anyio.open_file` | دالة |
 | `افتراضي_SSL_سياق` | `httpcore.default_ssl_context` | دالة |
 | `افتراضي_مُنسّق` | `uvicorn.logging.DefaultFormatter` | دالة |
-| `افصل_معطى_نص` | `click.shell_completion.split_arg_string` | دالة |
 | `اقفل_3` | `anyio.Lock` | دالة |
 | `اقفل_إحصائيات_2` | `anyio.LockStatistics` | دالة |
 | `انتظر_قابل_للقراءة` | `anyio.wait_readable` | دالة |
@@ -214,20 +205,10 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `بايت_استقبال_تدفق` | `anyio.abc.ByteReceiveStream` | دالة |
 | `بايت_تدفق_3` | `httpx.ByteStream` | دالة |
 | `بايت_تدفق_4` | `httpx2.ByteStream` | دالة |
-| `بايتات_إدخال_إخراج_نسخ` | `click.testing.BytesIOCopy` | دالة |
 | `برمجية_وسيطة_WSGI_بناء_بيئة` | `uvicorn.middleware.wsgi.build_environ` | دالة |
 | `بروتوكول_خطأ_2` | `httpx.ProtocolError` | دالة |
 | `بروتوكول_خطأ_3` | `httpx2.ProtocolError` | دالة |
 | `بروتوكول_خطأ_4` | `h11.ProtocolError` | دالة |
-| `بروتوكولات_HTTP_HTTP_أدوات_تنفيذ_اطلب_استجابة_دورة` | `uvicorn.protocols.http.httptools_impl.RequestResponseCycle` | دالة |
-| `بروتوكولات_HTTP_تدفق_تحكم` | `uvicorn.protocols.http.h11_impl.FlowControl` | دالة |
-| `بروتوكولات_HTTP_خدمة_غير_متاح` | `uvicorn.protocols.http.h11_impl.service_unavailable` | دالة |
-| `بروتوكولات_أدوات_احصل_بعيد_عنوان` | `uvicorn.protocols.utils.get_remote_addr` | دالة |
-| `بروتوكولات_أدوات_احصل_عميل_عنوان` | `uvicorn.protocols.utils.get_client_addr` | دالة |
-| `بروتوكولات_أدوات_احصل_محلي_عنوان` | `uvicorn.protocols.utils.get_local_addr` | دالة |
-| `بروتوكولات_أدوات_احصل_مسار_بـ_استعلام_نص` | `uvicorn.protocols.utils.get_path_with_query_string` | دالة |
-| `بروتوكولات_أدوات_هو_SSL` | `uvicorn.protocols.utils.is_ssl` | دالة |
-| `بروتوكولات_ويب_سوكت_ويب_سوكت_تنفيذ_خادم` | `uvicorn.protocols.websockets.websockets_impl.Server` | دالة |
 | `بعيد_بروتوكول_خطأ` | `httpx.RemoteProtocolError` | دالة |
 | `بعيد_بروتوكول_خطأ_2` | `httpx2.RemoteProtocolError` | دالة |
 | `بعيد_بروتوكول_خطأ_3` | `h11.RemoteProtocolError` | دالة |
@@ -255,13 +236,10 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `تصديق_2` | `httpx2.Auth` | دالة |
 | `تضمين_اطلب_رؤوس` | `httpcore._models.include_request_headers` | دالة |
 | `تقدّم_شريط` | `click.progressbar` | دالة |
-| `تلقائي_HTTP_بروتوكول` | `uvicorn.protocols.http.auto.AutoHTTPProtocol` | دالة |
-| `تلقائي_حلقة_مصنع` | `uvicorn.loops.auto.auto_loop_factory` | دالة |
 | `تم_2` | `h11.DONE` | دالة |
 | `تنسيق_اسم_ملف` | `click.format_filename` | دالة |
 | `جرّد_تصديق_من_URL` | `aiohttp.client.strip_auth_from_url` | دالة |
 | `حاجة_بيانات` | `h11.NEED_DATA` | دالة |
-| `حالي_افتراضي_عالج_محدِّد` | `anyio.to_process.current_default_process_limiter` | دالة |
 | `حالي_غير_متزامن_مكتبة` | `httpcore._synchronization.current_async_library` | دالة |
 | `حالي_وقت` | `anyio.current_time` | دالة |
 | `حدث_2` | `anyio.Event` | دالة |
@@ -316,11 +294,9 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `شرط_إحصائيات_2` | `anyio.ConditionStatistics` | دالة |
 | `شغّل_2` | `uvicorn.run` | دالة |
 | `شغّل_3` | `anyio.run` | دالة |
-| `شغّل_زامن` | `anyio.to_process.run_sync` | دالة |
 | `شغّل_عالج_3` | `anyio.run_process` | دالة |
 | `شغّل_متغير` | `anyio.lowlevel.RunVar` | دالة |
 | `شغّل_منتهٍ_خطأ` | `anyio.RunFinishedError` | دالة |
-| `صدى_إدخال_قياسي` | `click.testing.EchoingStdin` | دالة |
 | `صدى_عبر_صفّاح` | `click.echo_via_pager` | دالة |
 | `صف_معلومة_قاموس` | `click.types.TupleInfoDict` | دالة |
 | `ضع_2` | `httpx.put` | دالة |
@@ -328,7 +304,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `عائم_مدى` | `click.FloatRange` | دالة |
 | `عائم_معامل_نوع` | `click.types.FloatParamType` | دالة |
 | `عالج` | `uvicorn.supervisors.multiprocess.Process` | دالة |
-| `عالج_عامل` | `anyio.to_process.process_worker` | دالة |
 | `عدد_صحيح_مدى` | `click.IntRange` | دالة |
 | `عدد_صحيح_معامل_نوع` | `click.types.IntParamType` | دالة |
 | `عدد_مدى_معلومة_قاموس` | `click.types.NumberRangeInfoDict` | دالة |
@@ -336,7 +311,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `عميل_3` | `httpx2.Client` | دالة |
 | `عميل_4` | `h11.CLIENT` | دالة |
 | `عميل_اتصال_خطأ` | `aiohttp.ClientConnectionError` | دالة |
-| `عميل_غير_متصل` | `uvicorn.protocols.utils.ClientDisconnected` | دالة |
 | `عميل_موصِّل_خطأ` | `aiohttp.ClientConnectorError` | دالة |
 | `عميل_وكيل_اتصال_خطأ` | `aiohttp.ClientProxyConnectionError` | دالة |
 | `غير_HTTP_URL_إعادة_توجيه_عميل_خطأ` | `aiohttp.NonHttpUrlRedirectClientError` | دالة |
@@ -392,7 +366,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `مؤقت_ملف` | `anyio.TemporaryFile` | دالة |
 | `متصل_udp_مقبس` | `anyio.abc.ConnectedUDPSocket` | دالة |
 | `متصل_يونكس_حزمة_بيانات_مقبس` | `anyio.abc.ConnectedUNIXDatagramSocket` | دالة |
-| `متعدد_العمليات` | `uvicorn.main.Multiprocess` | دالة |
 | `متعدد_العمليات_أنبوب` | `uvicorn.supervisors.multiprocess.Pipe` | دالة |
 | `متن_كاتب` | `h11._writers.BodyWriter` | دالة |
 | `مجموعة_مهلة` | `httpx.PoolTimeout` | دالة |
@@ -444,7 +417,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `مهمة_مُلغى` | `anyio.TaskCancelled` | دالة |
 | `مورد_حارس` | `anyio.ResourceGuard` | دالة |
 | `موقوف` | `h11.PAUSED` | دالة |
-| `مُخزّن_مؤقتاً_بايت_استقبال_تدفق` | `anyio.to_process.BufferedByteReceiveStream` | دالة |
 | `مُقفّز_قارئ` | `h11._readers.ChunkedReader` | دالة |
 | `مُقفّز_كاتب` | `h11._writers.ChunkedWriter` | دالة |
 | `مُنوَّع_سمة` | `anyio.typed_attribute` | دالة |
@@ -462,7 +434,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `نقرة_أدوات_حلّ_لون_افتراضي` | `click.utils.resolve_color_default` | دالة |
 | `نقرة_أمر` | `click.command` | دالة |
 | `نقرة_أنواع_حوّل_نوع` | `click.types.convert_type` | دالة |
-| `نقرة_اختبر_نتيجة` | `click.testing.Result` | دالة |
 | `نقرة_استثناء` | `click.ClickException` | دالة |
 | `نقرة_افتح_ملف` | `click.open_file` | دالة |
 | `نقرة_تأكيد` | `click.confirm` | دالة |
@@ -488,7 +459,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `نهاية_من_تدفق` | `anyio.EndOfStream` | دالة |
 | `نهاية_من_رسالة` | `h11.EndOfMessage` | دالة |
 | `نواة_HTTP_اتصال` | `httpcore.HTTPConnection` | دالة |
-| `واجهة_سطر_مُشغّل` | `click.testing.CliRunner` | دالة |
 | `وحّد_و_تحقق` | `h11._events.normalize_and_validate` | دالة |
 | `وقفة` | `click.pause` | دالة |
 | `وكيل_2` | `httpx.Proxy` | دالة |
@@ -501,15 +471,7 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `وهمي_ناقل` | `httpx.MockTransport` | دالة |
 | `وهمي_ناقل_2` | `httpx2.MockTransport` | دالة |
 | `ويب_سوكت_2` | `httpx2.websocket` | دالة |
-| `ويب_مقبس_إغلاق_حدث` | `uvicorn.protocols.websockets.websockets_impl.WebSocketCloseEvent` | دالة |
-| `ويب_مقبس_اتصل_حدث` | `uvicorn.protocols.websockets.websockets_impl.WebSocketConnectEvent` | دالة |
-| `ويب_مقبس_استجابة_ابدأ_حدث` | `uvicorn.protocols.websockets.websockets_impl.WebSocketResponseStartEvent` | دالة |
-| `ويب_مقبس_استجابة_متن_حدث` | `uvicorn.protocols.websockets.websockets_impl.WebSocketResponseBodyEvent` | دالة |
-| `ويب_مقبس_اقبل_حدث` | `uvicorn.protocols.websockets.websockets_impl.WebSocketAcceptEvent` | دالة |
-| `ويب_مقبس_بروتوكول` | `uvicorn.protocols.websockets.auto.WebSocketProtocol` | دالة |
 | `ويب_مقبس_بيانات_طابور` | `aiohttp.client.WebSocketDataQueue` | دالة |
-| `ويب_مقبس_فصل_حدث` | `uvicorn.protocols.websockets.websockets_impl.WebSocketDisconnectEvent` | دالة |
-| `ويب_مقبس_نطاق` | `uvicorn.protocols.websockets.websockets_impl.WebSocketScope` | دالة |
 | `يجب_إغلاق` | `h11.MUST_CLOSE` | دالة |
 | `ينبغي_جرّد_ANSI` | `click.utils.should_strip_ansi` | دالة |
 | `يونكس_حزمة_بيانات_مقبس` | `anyio.abc.UNIXDatagramSocket` | دالة |
