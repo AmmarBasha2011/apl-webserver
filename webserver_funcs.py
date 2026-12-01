@@ -1468,7 +1468,6 @@ WEBS_CONSTS = {
     "HTTP_نواة_نماذج_رأس_أنواع": "httpcore._models.HeaderTypes",
     "HTTP_نواة_واجهة_برمجية_امتداد": "httpcore._api.Extensions",
     "HTTP_نواة_واجهة_برمجية_تعليقات": "httpcore._api.annotations",
-    "رمز_R": "click.decorators.R",
     "SSL_بروتوكول_إصدار": "uvicorn.config.SSL_PROTOCOL_VERSION",
     "رمز_UUID": "click.UUID",
     "UUID_معامل_نوع_اسم": "click.types.UUIDParameterType.name",
