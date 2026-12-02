@@ -89,7 +89,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `socks_وكيل` | `httpcore.SOCKSProxy` | دالة |
 | `sse_خطأ` | `httpx2.SSEError` | دالة |
 | `udp_مقبس` | `anyio.abc.UDPSocket` | دالة |
-| `آمن_نداء` | `click.types.safecall` | دالة |
 | `أبقِ_افتح_ملف` | `click.utils.KeepOpenFile` | دالة |
 | `أحداث_رؤوس` | `h11._events.Headers` | دالة |
 | `أداة_تحقق` | `h11._util.validate` | دالة |
@@ -186,7 +185,6 @@ pip install aiohttp anyio click h11 httpcore httptools httpx httpx2 uvicorn
 | `اطلب_خطأ_2` | `httpx2.RequestError` | دالة |
 | `اطلب_لا_قراءة` | `httpx.RequestNotRead` | دالة |
 | `اطلب_لا_قراءة_2` | `httpx2.RequestNotRead` | دالة |
-| `اعمل_افتراضي_قصير_مساعدة` | `click.core.make_default_short_help` | دالة |
 | `اعمل_نص` | `click.core.make_str` | دالة |
 | `افتح_إشارة_مستقبِل` | `anyio.open_signal_receiver` | دالة |
 | `افتح_تدفق` | `click.types.open_stream` | دالة |

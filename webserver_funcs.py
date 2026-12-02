@@ -69,7 +69,6 @@ WEBS_FUNCS = {
     "socks_وكيل": "httpcore.SOCKSProxy",
     "sse_خطأ": "httpx2.SSEError",
     "udp_مقبس": "anyio.abc.UDPSocket",
-    "آمن_نداء": "click.types.safecall",
     "أبقِ_افتح_ملف": "click.utils.KeepOpenFile",
     "أحداث_رؤوس": "h11._events.Headers",
     "أداة_تحقق": "h11._util.validate",
@@ -166,7 +165,6 @@ WEBS_FUNCS = {
     "اطلب_خطأ_2": "httpx2.RequestError",
     "اطلب_لا_قراءة": "httpx.RequestNotRead",
     "اطلب_لا_قراءة_2": "httpx2.RequestNotRead",
-    "اعمل_افتراضي_قصير_مساعدة": "click.core.make_default_short_help",
     "اعمل_نص": "click.core.make_str",
     "افتح_إشارة_مستقبِل": "anyio.open_signal_receiver",
     "افتح_تدفق": "click.types.open_stream",
@@ -1566,7 +1564,6 @@ WEBS_CONSTS = {
     "تعليقات_3": "uvicorn.supervisors.annotations",
     "تعليقات_4": "uvicorn.supervisors.basereload.annotations",
     "تعليقات_6": "uvicorn.supervisors.watchfilesreload.annotations",
-    "تلقائي_لفّ_لأجل_ANSI": "click.utils.auto_wrap_for_ansi",
     "ثنائي_تدفقات": "click.utils.binary_streams",
     "جزء_امتداد": "h11._abnf.chunk_ext",
     "جزء_حجم": "h11._abnf.chunk_size",
@@ -1774,7 +1771,6 @@ WEBS_CONSTS = {
     "مجموعة_مهلة_معطيات_2": "httpx2.PoolTimeout.args",
     "محتوى_طول_أقصى_أرقام": "h11._headers.CONTENT_LENGTH_MAX_DIGITS",
     "محلي_بروتوكول_خطأ_معطيات_2": "httpx2.LocalProtocolError.args",
-    "مسار_محلل_5": "anyio.Path.parser",
     "مسجّل_3": "uvicorn.supervisors.basereload.logger",
     "معامل_مصدر_أمر_سطر": "click.ParameterSource.COMMANDLINE",
     "معامل_مصدر_افتراضي": "click.ParameterSource.DEFAULT",
@@ -1844,7 +1840,6 @@ WEBS_CONSTS = {
     "واجهات": "uvicorn.config.INTERFACES",
     "واجهة_نوع": "uvicorn.config.InterfaceType",
     "وكيل_خطأ_معطيات_2": "httpx2.ProxyError.args",
-    "ويندوز": "click.termui.WIN",
 }
 
 IMPORT_MODULES = ['aiohttp', 'anyio', 'click', 'h11', 'httpcore', 'httptools', 'httpx', 'httpx2', 'uvicorn']
