@@ -1592,7 +1592,7 @@ WEBS_CONSTS = {
     "خادم_نوع_فحص": "uvicorn.server.TYPE_CHECKING",
     "خيار_معامل_نوع_اسم": "click.Option.param_type_name",
     "خيط_محليّات": "anyio.from_thread.threadlocals",
-    "دالة": "h11._events.method",
+    "دالة_خادم": "h11._events.method",
     "دالة_2": "h11._abnf.method",
     "رأس_أنواع": "httpcore._api.HeaderTypes",
     "رأس_حقل": "h11._readers.header_field",
